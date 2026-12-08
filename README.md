@@ -1,5 +1,7 @@
 ### EX10 [PROJECT] Sentimental Analysis on Any Dataset Using Rapidminer
-### DATE: 
+### NAME: SUJITHA S
+### REGISTER NO: 212225040436
+### DATE: 08-12-26
 ### AIM: To create a project for Sentimental Analysis on Any Dataset a Using Rapidminer
 ### Description: 
 <div align = "justify">
@@ -27,4 +29,16 @@
 
 ### Output:
 
+<img width="1168" height="786" alt="image" src="https://github.com/user-attachments/assets/56a4e827-a187-4773-aa5b-e973b176e26e" />
+
+<img width="1183" height="775" alt="image" src="https://github.com/user-attachments/assets/c886f6df-8f02-412a-8b3f-015e819eb8cc" />
+
+<img width="1162" height="782" alt="image" src="https://github.com/user-attachments/assets/578a96ac-a0a2-4940-b18f-7f092c464f45" />
+
+<img width="1917" height="593" alt="image" src="https://github.com/user-attachments/assets/bac4ecaf-4c6e-4b68-a62a-5fc3890690b1" />
+
+<img width="1387" height="508" alt="image" src="https://github.com/user-attachments/assets/763eb25a-3306-4f1b-a867-0de5322f310d" />
+
 ### Result:
+
+Sentiment analysis was done on 5000 IMDb movie reviews using Naive Bayes with 10-fold cross validation in RapidMiner. After tokenizing, removing stopwords, stemming and TF-IDF, the model gave an accuracy of 78.84%. The confusion matrix shows 1991 true positives and 1951 true negatives, with balanced precision (about 78-79%) and recall (about 78-80%) for both classes. Increasing the sample from 3000 to 5000 reviews improved accuracy from 63.23% to 78.84%.
